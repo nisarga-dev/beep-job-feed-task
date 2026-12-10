@@ -2,7 +2,6 @@
 - Updated min_years to take the first/lowest number instead of the last number in ranges.
 - Normalized company, title, and city casing/whitespace in dedupe without editing tests/.
 - Added search(jobs, city=None, role_contains=None, fresher_only=True) sorted newest-first by posted_on.
-- Added GET /jobs endpoint in api.py using Flask with city, q, and fresher_only query params and deployed on Render.
-- Chose Backend track only; skipped Frontend UI to stay within the 60-90 minute scope.
-- Left out fuzzy matching, pagination, and date-format normalization beyond ISO string ordering.
-- Kept all existing function names and signatures unchanged for hidden test compatibility.
+- Added GET /jobs endpoint in api.py using Flask + Gunicorn live at https://beep-job-feed-task-3eux.onrender.com/jobs?city=Pune&q=analyst
+- Chose Backend track only; skipped Frontend UI, pagination, and fuzzy matching to stay within the 60-90 min scope.
+- Left out custom non-ISO date parsing beyond ISO string ordering; kept all existing function names and signatures intact.
